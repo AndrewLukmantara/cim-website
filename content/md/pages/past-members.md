@@ -308,7 +308,7 @@
    <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Alexander-Pratama.jpg"/>
         <h3 class="team-member-name">Alexander PRATAMA</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
+        <h2 class="team-member-position">Junior Portfolio Manager, Web Development Team head</h2>
         <h4 class="team-member-group">Industry Group: Technology</h4>
         <p class="team-member-description">Alexander is a Data Science student with a passion for Finance. Although new to finance, he is eager to learn as a portfolio manager. Interested by the intersection of investing and statistics, Alexander is enthusiastic to delve into the world of data-driven finance.</p>
         <div class="team-member-pad"></div>
@@ -316,7 +316,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Berkeley-Wong.jpg"/>
         <h3 class="team-member-name">Berkeley WONG Man Yin</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
+        <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Materials</h4>
         <p class="team-member-description">Berkeley Wong is a highly motivated and detail-oriented Economics and Finance student with a strong inclination towards technical analysis. He possesses a keen interest in both short-term and long-term trading strategies, and aspires to utilize his comprehensive understanding of economic theory and financial principles to conduct meticulous data analysis and forecasting. By employing these analytical skills, Berkeley aims to make well-informed investment decisions that align with his goal of achieving optimal outcomes.</p>
         <div class="team-member-pad"></div>
@@ -332,7 +332,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Joe-Liu.jpg"/>
         <h3 class="team-member-name">Joe LIU Cheuk Heng</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
+        <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Industrials</h4>
         <p class="team-member-description">Joe Liu is a Finance (Asset Management and Private Banking) undergraduate student at The University of Hong Kong. Driven and passionate about investment, he joined CIM with research interest in industrials and tech stocks.</p>
         <div class="team-member-pad"></div>
@@ -340,7 +340,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Jorya-Zhou.JPG"/>
         <h3 class="team-member-name">Jorya ZHOU Qingzhuo</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
+        <h2 class="team-member-position">Junior Portfolio Manager, Web Development Team Member</h2>
         <h4 class="team-member-group">Industry Group: Energy</h4>
         <p class="team-member-description">Jorya Zhou Qingzhuo, a student majoring in Economics and Finance, possesses a profound fascination for the stock market and investment strategies. Seeking to deepen her understanding of financial markets, she eagerly joined the CIM with the aim of acquiring analytical skills and gaining valuable insights into the dynamic world of finance. Jorya views her involvement in CIM as an enriching opportunity to delve into the complexities of the stock market, comprehend the inner workings of the financial industry, and uncover strategies that can yield consistent returns.</p>
         <div class="team-member-pad"></div>
@@ -383,38 +383,6 @@
         <h2 class="team-member-position">Junior Portfolio Manager, Web Development Team Member</h2>
         <h4 class="team-member-group">Industry Group: Utilities</h4>
         <p class="team-member-description">Liu Peter Hong Zhi is a BEng(DS&E) student who currently works as a junior portfolio manager at CIM. He is a member of the web development team and enjoys coding, particularly in the areas of data analysis, web development, and machine learning. Despite having limited experience, Liu Peter Hong Zhi is intrigued by the financial market and is eager to expand his knowledge and learn more about the finance industry. He is excited about the opportunity to gain experience in investment through CIM.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-        <img class="team-member-pfp" src="../../img/past-members-pic/Alexander-Pratama.jpg"/>
-        <h3 class="team-member-name">Alexander PRATAMA</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager, Web Development Team head</h2>
-        <h4 class="team-member-group">Industry Group: Technology</h4>
-        <p class="team-member-description">Alexander is a Data Science student with a passion for Finance. Although new to finance, he is eager to learn as a portfolio manager. Interested by the intersection of investing and statistics, Alexander is enthusiastic to delve into the world of data-driven finance.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-        <img class="team-member-pfp" src="../../img/past-members-pic/Berkeley-Wong.jpg"/>
-        <h3 class="team-member-name">Berkeley WONG Man Yin</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
-        <h4 class="team-member-group">Industry Group: Materials</h4>
-        <p class="team-member-description">Berkeley Wong is a highly motivated and detail-oriented Economics and Finance student with a strong inclination towards technical analysis. He possesses a keen interest in both short-term and long-term trading strategies, and aspires to utilize his comprehensive understanding of economic theory and financial principles to conduct meticulous data analysis and forecasting. By employing these analytical skills, Berkeley aims to make well-informed investment decisions that align with his goal of achieving optimal outcomes.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-        <img class="team-member-pfp" src="../../img/past-members-pic/Joe-Liu.jpg"/>
-        <h3 class="team-member-name">Joe LIU Cheuk Heng</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
-        <h4 class="team-member-group">Industry Group: Industrials</h4>
-        <p class="team-member-description">Joe Liu is a Finance (Asset Management and Private Banking) undergraduate student at The University of Hong Kong. Driven and passionate about investment, he joined CIM with research interest in industrials and tech stocks.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-        <img class="team-member-pfp" src="../../img/past-members-pic/Jorya-Zhou.jpg"/>
-        <h3 class="team-member-name">Jorya ZHOU Qingzhuo</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager, Web Development Team Member</h2>
-        <h4 class="team-member-group">Industry Group: Energy</h4>
-        <p class="team-member-description">Jorya Zhou Qingzhuo, a student majoring in Economics and Finance, possesses a profound fascination for the stock market and investment strategies. Seeking to deepen her understanding of financial markets, she eagerly joined the CIM with the aim of acquiring analytical skills and gaining valuable insights into the dynamic world of finance. Jorya views her involvement in CIM as an enriching opportunity to delve into the complexities of the stock market, comprehend the inner workings of the financial industry, and uncover strategies that can yield consistent returns.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
